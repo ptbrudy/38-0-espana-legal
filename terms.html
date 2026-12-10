@@ -3,49 +3,120 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Términos y Condiciones / Terms of Service — 38-0 España</title>
+  <title>Términos, Condiciones y Bases Legales / Terms &amp; Official Rules — 38-0 España</title>
   <style>
     :root { --bg:#0B0F17; --card:#131926; --border:#243047; --text:#F8FAFC; --muted:#CBD5E1; --sub:#94A3B8; --gold:#F59E0B; --emerald:#10B981; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 24px 16px 64px; }
     .wrap { max-width: 860px; margin: 0 auto; }
-    .top-nav { margin-bottom: 18px; }
+    .top-nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 10px; }
     .top-nav a { color: var(--gold); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .lang-switch button { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 14px; cursor: pointer; font-weight: 600; margin-left: 6px; }
+    .lang-switch button.active { border-color: var(--gold); color: var(--gold); }
     article { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; }
     h1 { font-size: 26px; color: var(--gold); margin-bottom: 6px; }
     .meta { color: var(--sub); font-size: 13px; margin-bottom: 20px; }
     h2 { font-size: 18px; color: var(--emerald); margin: 22px 0 8px; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
     p, li { color: var(--muted); font-size: 14.5px; margin-bottom: 10px; }
     ul { padding-left: 20px; margin-bottom: 12px; }
+    .box { background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.35); border-radius: 12px; padding: 14px 16px; margin: 14px 0; }
     a { color: var(--gold); }
+    .hidden { display: none; }
+    footer { text-align: center; color: var(--sub); font-size: 12px; margin-top: 28px; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="top-nav"><a href="./index.html">← 38-0 España</a></div>
-    <article>
-      <h1>Términos y Condiciones / Terms of Service</h1>
-      <p class="meta">Última actualización: 10 de diciembre de 2026 · WestJay Apps · <a href="mailto:soporte.westjay@gmail.com">soporte.westjay@gmail.com</a></p>
+    <div class="top-nav">
+      <a href="./index.html">← 38-0 España</a>
+      <div class="lang-switch">
+        <button id="btn-es" class="active" onclick="setLang('es')">🇪🇸 Español</button>
+        <button id="btn-en" onclick="setLang('en')">🇬🇧 English</button>
+      </div>
+    </div>
 
-      <h2>1. Aceptación / Acceptance</h2>
-      <p>Al descargar o utilizar <strong>38-0 España</strong> aceptas estos Términos y Condiciones y nuestra <a href="./privacy-policy.html">Política de Privacidad</a>. / By downloading or using <strong>38-0 España</strong>, you agree to these Terms and our Privacy Policy.</p>
+    <!-- SPANISH -->
+    <article id="content-es">
+      <h1>Términos, Condiciones y Bases Legales — 38-0 España</h1>
+      <p class="meta">Última actualización: 10 de diciembre de 2026 · Organizador: WestJay Apps · Contacto: <a href="mailto:soporte.westjay@gmail.com">soporte.westjay@gmail.com</a></p>
 
-      <h2>2. Uso justo y cuentas / Fair Play &amp; Accounts</h2>
+      <h2>1. Aceptación</h2>
+      <p>Al descargar o utilizar <strong>38-0 España</strong> aceptas estos Términos y Condiciones, las Bases Legales de premios y nuestra <a href="./privacy-policy.html">Política de Privacidad</a>.</p>
+
+      <h2>2. Participación gratuita y juego limpio</h2>
       <ul>
-        <li>Cada jugador puede usar una única cuenta verificada para competir en los rankings oficiales (Diario, Mensual y Anual).</li>
-        <li>Queda prohibido el uso de bots, manipulación del reloj del dispositivo, modificación del paquete de la app o creación de cuentas múltiples para alterar clasificaciones.</li>
-        <li>WestJay Apps se reserva el derecho a descalificar puntuaciones fraudulentas o suspender cuentas que incumplan estas normas.</li>
+        <li><strong>Sin compra necesaria:</strong> la participación en todos los modos de juego y en los rankings oficiales con premio es <strong>100 % gratuita</strong>. No existe ninguna cuota de entrada ni compra obligatoria.</li>
+        <li><strong>Una cuenta por persona y dispositivo:</strong> cada jugador puede registrar y utilizar una única cuenta verificada por teléfono móvil. El uso de múltiples cuentas, emuladores, bots, manipulación del reloj del dispositivo o alteración del paquete de la app conllevará la descalificación inmediata.</li>
+        <li><strong>Requisitos de edad:</strong> los premios están reservados a personas mayores de 18 años o menores con consentimiento verificable de su madre, padre o tutor legal.</li>
       </ul>
 
-      <h2>3. Rankings y Premios / Leaderboards &amp; Prizes</h2>
-      <p>Los premios promocionales (como tarjetas regalo para los primeros clasificados del ranking mensual o anual) son gratuitos, no requieren compra alguna y están sujetos a verificación de cuenta legítima. Apple Inc. y Google LLC no patrocinan ni participan en ningún premio o sorteo de esta aplicación.</p>
+      <h2>3. Bases Legales de los Premios Oficiales</h2>
+      <div class="box">
+        <p><strong>Premio Mensual (Top #1 del Ranking Mensual):</strong> Tarjeta regalo digital de Amazon por valor de <strong>10 €</strong> (o importe equivalente en la tienda Amazon del país del ganador si reside fuera de España). Cierre el último día de cada mes a las <strong>23:59 UTC</strong>.</p>
+        <p style="margin-bottom:0;"><strong>Premio Anual / Temporada (Top #1 del Ranking Anual):</strong> Tarjeta regalo digital de Amazon por valor de <strong>100 €</strong> (o importe equivalente en la tienda Amazon del país del ganador). Cierre cada <strong>30 de junio a las 23:59 UTC</strong>.</p>
+      </div>
+      <ul>
+        <li><strong>Crecimiento de premios:</strong> los importes base anteriores podrán incrementarse y ampliarse a más posiciones del Top a medida que crezca la comunidad activa de la aplicación. Cualquier mejora del bote se anunciará en la propia app.</li>
+        <li><strong>Criterio de ganador y desempate:</strong> gana la cuenta verificada con mayor puntuación acumulada en el periodo correspondiente del Reto Diario. En caso de empate exacto a puntos, desempatará: (1) mayor puntuación conseguida en un solo Reto Diario dentro del periodo; (2) mayor número de victorias; (3) quien haya alcanzado esa puntuación antes.</li>
+        <li><strong>Verificación y entrega:</strong> contactaremos con el ganador al correo electrónico verificado de su cuenta dentro de los 5 días posteriores al cierre. El ganador dispondrá de 10 días naturales para confirmar su país/tienda Amazon preferida; la tarjeta regalo digital se enviará por correo en un plazo máximo de 15 días. Si el ganador no responde o incumple estas normas, el premio pasará al siguiente clasificado válido.</li>
+        <li><strong>Impuestos:</strong> cualquier obligación fiscal personal derivada de la recepción del premio corresponde al ganador conforme a la legislación de su país de residencia.</li>
+      </ul>
 
-      <h2>4. Juego no oficial / Unofficial App Disclaimer</h2>
-      <p>38-0 España es una aplicación independiente de simulación y trivia futbolística. No está afiliada, autorizada ni patrocinada por ninguna liga profesional, club, federación o jugador. Las estadísticas y valoraciones son estimaciones ficticias con fines de entretenimiento.</p>
+      <h2>4. Exención de marcas y patrocinio</h2>
+      <p><strong>Amazon, Google LLC y Apple Inc. no patrocinan, avalan, administran ni tienen relación alguna con esta aplicación ni con sus premios.</strong></p>
+      <p>38-0 España es un juego independiente y no oficial de simulación y trivia futbolística. No está afiliado, autorizado ni patrocinado por ninguna liga profesional, club, federación o futbolista. Los escudos son diseños heráldicos originales y las valoraciones son estimaciones ficticias con fines de entretenimiento.</p>
 
-      <h2>5. Contacto / Contact</h2>
-      <p>Para cualquier consulta sobre estos términos escribe a <a href="mailto:soporte.westjay@gmail.com">soporte.westjay@gmail.com</a>.</p>
+      <h2>5. Contacto</h2>
+      <p>Para cualquier consulta sobre estas bases legales o premios escribe a <a href="mailto:soporte.westjay@gmail.com">soporte.westjay@gmail.com</a>.</p>
     </article>
+
+    <!-- ENGLISH -->
+    <article id="content-en" class="hidden">
+      <h1>Terms of Service &amp; Official Prize Rules — 38-0 España</h1>
+      <p class="meta">Last updated: December 10, 2026 · Organizer: WestJay Apps · Contact: <a href="mailto:soporte.westjay@gmail.com">soporte.westjay@gmail.com</a></p>
+
+      <h2>1. Acceptance</h2>
+      <p>By downloading or using <strong>38-0 España</strong>, you agree to these Terms of Service, Official Prize Rules, and our <a href="./privacy-policy.html">Privacy Policy</a>.</p>
+
+      <h2>2. Free Entry &amp; Fair Play</h2>
+      <ul>
+        <li><strong>No purchase necessary:</strong> participation in all game modes and official prize leaderboards is <strong>100% free</strong>.</li>
+        <li><strong>One account per person and device:</strong> each player may register and use only one verified account per mobile device. Multi-accounting, bots, emulators, clock tampering, or app modification will result in disqualification.</li>
+        <li><strong>Eligibility:</strong> prizes are open to players aged 18+ (or minors with verifiable parental/guardian consent).</li>
+      </ul>
+
+      <h2>3. Official Prize Rules</h2>
+      <div class="box">
+        <p><strong>Monthly Prize (Monthly Leaderboard #1):</strong> Digital Amazon Gift Card worth <strong>€10</strong> (or equivalent value for the winner's local Amazon store upon request). Closes on the last day of each month at <strong>23:59 UTC</strong>.</p>
+        <p style="margin-bottom:0;"><strong>Annual / Season Prize (Annual Leaderboard #1):</strong> Digital Amazon Gift Card worth <strong>€100</strong> (or equivalent value for the winner's local Amazon store). Closes every <strong>June 30 at 23:59 UTC</strong>.</p>
+      </div>
+      <ul>
+        <li><strong>Growing prize pool:</strong> base prize amounts and rewarded Top positions may increase as the active player community grows.</li>
+        <li><strong>Tie-breakers:</strong> if two verified accounts tie on total points, ties are broken by: (1) highest single Daily Challenge score in the period; (2) highest total wins; (3) earliest timestamp achieving the score.</li>
+        <li><strong>Delivery:</strong> winners are contacted via their verified account email within 5 days of period close and have 10 calendar days to confirm their preferred country Amazon store. Digital gift cards are delivered within 15 days. Unclaimed or disqualified prizes pass to the next eligible rank.</li>
+      </ul>
+
+      <h2>4. Non-Affiliation &amp; Sponsor Disclaimer</h2>
+      <p><strong>Amazon, Google LLC, and Apple Inc. are not sponsors of, and are not affiliated with, this app or its prizes in any way.</strong></p>
+      <p>38-0 España is an independent, unofficial football simulation and trivia game with no affiliation to any league, club, federation, or player.</p>
+
+      <h2>5. Contact</h2>
+      <p>Questions? Email <a href="mailto:soporte.westjay@gmail.com">soporte.westjay@gmail.com</a>.</p>
+    </article>
+
+    <footer>
+      <p>© 2026 WestJay Apps · <a href="./privacy-policy.html">Privacidad / Privacy</a> · <a href="./delete-account.html">Eliminar cuenta / Delete Account</a></p>
+    </footer>
   </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-es').classList.toggle('hidden', lang !== 'es');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+  </script>
 </body>
 </html>
